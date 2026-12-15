@@ -8,6 +8,7 @@ My daily coding practice, DSA, competitive programming and problem-solving solut
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -17,8 +18,22 @@ My daily coding practice, DSA, competitive programming and problem-solving solut
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0268-missing-number) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
