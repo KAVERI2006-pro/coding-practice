@@ -11,6 +11,7 @@ My daily coding practice, DSA, competitive programming and problem-solving solut
 | [0189-rotate-array](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0414-third-maximum-number) |
+| [0867-transpose-matrix](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0867-transpose-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -44,4 +45,9 @@ My daily coding practice, DSA, competitive programming and problem-solving solut
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0048-rotate-image) |
+| [0867-transpose-matrix](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0867-transpose-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/KAVERI2006-pro/coding-practice/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
